@@ -33,13 +33,16 @@
           "contacts/adding-contacts",
           "contacts/managing-contacts",
           "contacts/contact-details",
-          "contacts/follow-ups"
+          "contacts/follow-ups",
+          "untitled-page-2"
         ]
       },
       "digital-business-card",
       {
         "group": "Profile",
-        "pages": []
+        "pages": [
+          "untitled-page-3"
+        ]
       },
       {
         "group": "Meetings",
