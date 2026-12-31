@@ -34,14 +34,14 @@
           "contacts/managing-contacts",
           "contacts/contact-details",
           "contacts/follow-ups",
-          "untitled-page-2"
+          "contact-drafts"
         ]
       },
       "digital-business-card",
       {
         "group": "Profile",
         "pages": [
-          "untitled-page-3"
+          "profile"
         ]
       },
       {
