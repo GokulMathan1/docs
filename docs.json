@@ -38,6 +38,10 @@
       },
       "digital-business-card",
       {
+        "group": "Profile",
+        "pages": []
+      },
+      {
         "group": "Meetings",
         "pages": [
           "untitled-page",
